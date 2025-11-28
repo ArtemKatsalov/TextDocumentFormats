@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<transports>
+    <transport mode="car" owned="yes">
+    <name>Car</name>
+    <type>Personal Vehicle</type>
+    <averageSpeed unit="km/h">60</averageSpeed>
+    <typicalUse>Commuting and city trips</typicalUse>
+    </transport>
+
+    <transport mode="bus" owned="no">
+        <name>City Bus</name>
+        <type>Public Transport</type>
+        <averageSpeed unit="km/h">25</averageSpeed>
+        <typicalUse>Commuting to work and moving between districts</typicalUse>
+    </transport>
+
+    <transport mode="bicycle" owned="yes">
+        <name>Bicycle</name>
+        <type>Personal Bike</type>
+        <averageSpeed unit="km/h">15</averageSpeed>
+        <typicalUse>Short city trips and outdoor recreation</typicalUse>
+    </transport>
+</transports>

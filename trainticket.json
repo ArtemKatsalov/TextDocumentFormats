@@ -1,0 +1,22 @@
+{
+  "ticketNumber": "AX1234567890",
+  "passengerName": "John Doe",
+  "from": "Warsaw Central",
+  "to": "Kraków Główny",
+  "departure": {
+    "date": "2025-12-15",
+    "time": "14:30"
+  },
+  "arrival": {
+    "date": "2025-12-15",
+    "time": "18:15"
+  },
+  "trainNumber": "IC 1310",
+  "coach": "B",
+  "seat": "24A",
+  "price": 89.50,
+  "currency": "PLN",
+  "isReturn": false,
+  "services": ["WiFi", "Meal included"],
+  "notes": null
+}

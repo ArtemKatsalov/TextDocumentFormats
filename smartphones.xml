@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<smartphones>
+    <smartphone brand="Samsung" model="Galaxy A71" releaseYear="2020">
+        <specs>
+            <screenSize unit="inch">6.7</screenSize>
+            <batteryCapacity unit="mAh">4500</batteryCapacity>
+            <storage unit="GB">128</storage>
+            <camera unit="MP">64</camera>
+        </specs>
+        <price currency="USD">599.99</price>
+    </smartphone>
+</smartphones>
